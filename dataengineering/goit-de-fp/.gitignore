@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+
+# Source datasets and generated lake data
+*.csv
+*.csv.part
+*.parquet
+/part1/checkpoints/
+/part2/data/
+/part2/landing/
+/part2/bronze/
+/part2/silver/
+/part2/gold/
+
+# Logs and temporary output
+*.log
+logs/
+tmp/
+*.tmp
+~$*
+
+# Separate cold-start test copy
+/part1-test/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
